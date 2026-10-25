@@ -20,7 +20,7 @@ My articles (with bibliographic information) can be found on the [arXiv](https:/
 
 _Students_
 
-[Fiona Blackett](https://fiona1729.com)
+[Fiona Blackett](https://fiona1729.com) 
 
 [Avery Borić](https://averyboric.github.io/)
 
@@ -28,8 +28,6 @@ _Students_
 _Former supervisees (including postdoctoral members of the VERSES theory group, cosupervised with [K Friston FRS](https://en.wikipedia.org/wiki/Karl_J._Friston))_
 
 [Lance Da Costa](https://scholar.google.com/citations?user=PCHqHCsAAAAJ&hl=en)
-
-[Rida Hamadani](https://ridahamadani.com/)
 
 [Marco Perin](https://scholar.google.com/citations?user=T43xleQAAAAJ&hl=en)
 
