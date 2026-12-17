@@ -47,7 +47,7 @@ header_pages:
  - talks.html
  - teaching.html
  - texts.html
- - blog.html
+ # - blog.html
 
 # Build settings
 # theme: minimal-mistakes-jekyll
