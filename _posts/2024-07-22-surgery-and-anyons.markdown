@@ -4,7 +4,7 @@ date: 2024-07-22
 permalink: /posts/2024/07/surgery-and-anyons/
 layout: post
 usemathjax: true
-published: true
+published: false
 tags:
   - projects and papers
   - reading guides
